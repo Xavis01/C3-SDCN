@@ -43,7 +43,7 @@ Este e o projeto integrador. Reaproveite o que voce fez em C1.A2 e C2.A2.
 
 ## Antes de entregar
 
-- [ ] Clone em OUTRA maquina e rode o comando unico - funciona?
-- [ ] A URL publica esta no ar?
+- [x] Clone em OUTRA maquina e rode o comando unico - funciona? (testei clonando do zero numa pasta limpa)
+- [x] A URL publica esta no ar? (https://plataforma-ia-c3a2.onrender.com)
 - [x] Toda configuracao esta em variavel de ambiente (nada fixo no codigo)?
 - [x] Os logs estao livres de dados pessoais?
