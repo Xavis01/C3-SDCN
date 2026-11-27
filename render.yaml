@@ -1,0 +1,21 @@
+# Blueprint do Render: New > Blueprint > escolhe este repo
+services:
+  - type: web
+    name: plataforma-ia-c3a2
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deploy/Dockerfile
+    dockerContext: .
+    healthCheckPath: /saude
+    autoDeploy: true
+    envVars:
+      - key: JWT_SEGREDO
+        generateValue: true
+      - key: USUARIOS
+        sync: false
+      - key: LIMITE_POR_MINUTO
+        value: "30"
+      - key: RESULTADO_TTL_HORAS
+        value: "24"
+      - key: RETENCAO_DIAS
+        value: "7"
